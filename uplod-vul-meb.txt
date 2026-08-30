@@ -1,0 +1,3 @@
+https://mebkenya.com/index.php?route=product/product/upload
+
+ https://mebkenya.com/index.php?route=common/filemanager/upload
